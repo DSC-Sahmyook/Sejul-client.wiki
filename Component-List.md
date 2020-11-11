@@ -30,5 +30,5 @@
 * 메인페이지
 * 회원정보_해시태그
 ![그룹 48](https://user-images.githubusercontent.com/38137135/98778753-24d98080-2436-11eb-8cab-cdefdbb549d4.png)
-<hr>
+
 추가 기재 예정입니다.
