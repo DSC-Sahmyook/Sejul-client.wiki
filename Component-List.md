@@ -7,7 +7,7 @@
 
 
 ![그룹 77](https://user-images.githubusercontent.com/38137135/98777373-f22e8880-2433-11eb-96f3-665b6743fb50.png)
-<hr>
+----------
 **Footer**
 사용페이지
 * 전체
@@ -57,6 +57,8 @@
 
 
 ![그룹 48](https://user-images.githubusercontent.com/38137135/98778753-24d98080-2436-11eb-8cab-cdefdbb549d4.png)
+
+
 ![그룹 82](https://user-images.githubusercontent.com/38137135/98939282-8a0f9d80-252c-11eb-896c-54ab9ff2df57.png)
 ----------
 추가 기재 예정입니다.
